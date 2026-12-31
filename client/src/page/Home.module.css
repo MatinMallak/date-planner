@@ -1,0 +1,87 @@
+.page {
+  min-height: 100vh;
+  padding: 48px 20px 72px;
+  direction: rtl;
+  background: #f8f6f8;
+  color: #29232b;
+  font-family: inherit;
+}
+
+.formCard {
+  width: 100%;
+  max-width: 680px;
+  margin: 32px auto 0;
+  padding: 36px;
+  background: #ffffff;
+  border: 1px solid #f0e8ee;
+  border-radius: 20px;
+  box-shadow: 0 12px 40px rgba(65, 35, 55, 0.07);
+}
+
+.formHeader {
+  margin-bottom: 32px;
+  text-align: right;
+}
+
+.title {
+  margin: 0 0 10px;
+  font-size: 26px;
+  font-weight: 800;
+  color: #352733;
+}
+
+.subtitle {
+  margin: 0;
+  color: #918590;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  width: 100%;
+}
+
+.form > * {
+  width: 100%;
+  min-width: 0;
+}
+
+.submitButton {
+  width: 100%;
+  min-height: 50px;
+  margin-top: 8px;
+  border: none;
+  border-radius: 12px;
+  background: #d96b9b;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition:
+    background 0.2s ease,
+    transform 0.2s ease;
+}
+
+.submitButton:hover {
+  background: #c65386;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 600px) {
+  .page {
+    padding: 24px 14px 48px;
+  }
+
+  .formCard {
+    margin-top: 20px;
+    padding: 24px 18px;
+    border-radius: 16px;
+  }
+
+  .title {
+    font-size: 22px;
+  }
+}

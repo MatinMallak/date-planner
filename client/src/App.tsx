@@ -1,5 +1,7 @@
+import { Home } from "./page/Home";
+
 export const App = () => {
-  return "Hello World";
+  return <Home />;
 };
 
 export default App;

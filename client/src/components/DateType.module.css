@@ -1,0 +1,60 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+}
+
+.label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #374151;
+}
+
+.options {
+  display: flex;
+  gap: 12px;
+  width: 100%;
+}
+
+.option {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  padding: 15px;
+
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+
+  background-color: #ffffff;
+  color: #374151;
+
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.option:hover {
+  border-color: #e879a5;
+  background-color: #fff8fb;
+}
+
+.radio {
+  width: 17px;
+  height: 17px;
+  margin: 0;
+
+  accent-color: #e879a5;
+  cursor: pointer;
+}
+
+.option:has(.radio:checked) {
+  border-color: #e879a5;
+  background-color: #fff5f9;
+}
+
+.optionText {
+  font-size: 14px;
+  font-weight: 500;
+}
